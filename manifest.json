@@ -1,0 +1,91 @@
+{
+  "name": "commodityreport",
+  "description": "基于第一财经快讯 API、LLM 和 Python 能力,定时获取前一日15:00至当日08:00的金银贵金属、大宗商品和原油相关快讯,生成 Excel 新闻表和开盘前影响简报。",
+  "version": "1.0.0",
+  "author": "commodityreport Team",
+  "trigger_keywords": [
+    "金银早报",
+    "贵金属早报",
+    "黄金新闻",
+    "白银新闻",
+    "大宗商品简报",
+    "原油新闻",
+    "金银市场影响分析",
+    "商品开盘前简报"
+  ],
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "use_demo_news": {
+        "type": "boolean",
+        "description": "当网页抓取失败或演示时，是否使用 data/demo_news.json 中的演示新闻数据继续执行。",
+        "default": true
+      },
+      "news_limit": {
+        "type": "integer",
+        "description": "最终报告输出的新闻数量上限，建议10-30条。注意：该参数不是网页抓取数量上限；系统应先获取目标时间窗口内所有候选快讯，再筛选输出。",        
+        "default": 20
+      },
+      "output_format": {
+        "type": "string",
+        "description": "输出格式，默认同时生成 Excel 和 Markdown。",
+        "enum": ["excel_markdown"],
+        "default": "excel_markdown"
+      },
+      "report_date": {
+        "type": "string",
+        "description": "报告日期，格式为 YYYY-MM-DD。默认使用当前日期。系统将抓取 report_date 前一日15:00至 report_date 当日08:00 的新闻。",
+        "default": ""
+      }
+    }
+  },
+  "entrypoint": {
+    "type": "python",
+    "working_dir": "skills/commodityreport",
+    "command": "python3 scripts/generate_outputs.py --news_limit {{news_limit}} --use_demo_news {{use_demo_news}} --output_format {{output_format}}"
+  },
+  "inputs": {
+    "news_sources": [
+      "https://www.yicai.com/api/ajax/getbrieflist"
+    ],
+    "structured_news": "data/commodity_news.json",
+    "demo_news": "data/demo_news.json",
+    "prompts": {
+      "news_extract": "prompts/news_extract.md",
+      "news_filter": "prompts/news_filter.md",
+      "impact_analyze": "prompts/impact_analyze.md",
+      "report_generation": "prompts/report_generation.md"
+    },
+    "rules": {
+      "fallback_rules": "rules/fallback_rules.md",
+      "report_rules": "rules/report_rules.md"
+    }
+  },
+  "outputs": {
+    "structured_news": "data/commodity_news.json",
+    "excel_news_table": "output/commodity_news_YYYYMMDD.xlsx",
+    "morning_brief": "output/morning_brief_YYYYMMDD.md",
+    "run_log": "output/run_log.txt"
+  },
+  "workflow": [
+    "每天08:00定时触发任务，或由用户在 Dashboard 手动触发。",
+    "确定报告日期 report_date。默认使用当前日期；如果用户指定日期，则使用指定日期。",
+    "根据 report_date 计算固定新闻时间窗口：前一日15:00至当日08:00。",
+    "调用第一财经快讯 API（https://www.yicai.com/api/ajax/getbrieflist）逐页获取快讯，",
+    "从当前页面开始翻页，直到获取到发布时间早于 window_start 的快讯为止。",
+    "只保留发布时间位于 window_start 与 window_end 之间的快讯。",
+    "从候选快讯中筛选与金银贵金属、大宗商品、原油、美元、利率、通胀和地缘政治相关的新闻。",
+    "调用 LLM 对筛选后的新闻进行摘要、资产关联、价格影响方向和影响强度分析。",
+    "将结构化新闻覆盖保存为 data/commodity_news.json。",
+    "调用 scripts/generate_output.py：Excel 输出所有相关新闻，Markdown 报告只输出10条最重要的。",
+    "如果用户提供邮箱地址，调用 scripts/send_email.py 将简报和 Excel 附件发送至指定邮箱。",
+    "只有当 API 返回空数据或少于3条目标时间窗口内的相关新闻时，才使用 data/demo_news.json。"
+  ],
+  "safety_boundary": [
+    "不连接真实交易账户。",
+    "不执行自动化交易。",
+    "不输出确定性的买入、卖出、做多、做空建议。",
+    "不承诺收益。",
+    "趋势判断仅表示新闻影响倾向，不构成投资建议。"
+  ]
+}

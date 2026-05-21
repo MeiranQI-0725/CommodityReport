@@ -1,0 +1,996 @@
+[
+  {
+    "news_id": "yc_12_103193542",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:48",
+    "title": "美军在阿曼湾登船搜查一艘伊朗油轮",
+    "url": "",
+    "summary": "美军在阿曼湾登船搜查一艘伊朗油轮，迫使其改道。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "美军直接拦截伊朗油轮加剧霍尔木兹海峡紧张局势，原油供应中断风险上升，支撑油价并通过通胀预期间接利好黄金。",
+    "risk_note": "需关注伊朗是否采取报复措施，短期内油价波动可能加剧。"
+  },
+  {
+    "news_id": "yc_12_103193534",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:43",
+    "title": "中信建投：全球石油库存锐减 能源短缺风险加剧",
+    "url": "",
+    "summary": "中信建投研报称美以伊冲突致霍尔木兹海峡通行受阻，全球石油库存以创纪录速度锐减，夏季能源短缺风险加剧。",
+    "region": "domestic",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "权威券商确认供应端收紧趋势，霍尔木兹持续受阻将推动油价上行，间接通过通胀和避险支撑黄金。",
+    "risk_note": "若伊美谈判取得进展，供应恢复可能逆转趋势。"
+  },
+  {
+    "news_id": "yc_14_103193499",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:31",
+    "title": "昨夜今晨重大事件汇总",
+    "url": "",
+    "summary": "昨夜今晨要闻汇总：李强签署矿产资源法实施条例；普京结束访华；美联储纪要显示通胀偏高、中东加剧不确定性；伊美将在伊斯兰堡谈判；特朗普称不急。",
+    "region": "domestic",
+    "category": "macro",
+    "related_assets": [
+      "gold",
+      "usd_index",
+      "crude_oil"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "美联储纪要偏鹰但中东局势持续紧张，宏观面多空交织；矿产法实施条例长期利好资源行业。",
+    "risk_note": "美联储若转向加息将对贵金属构成利空。"
+  },
+  {
+    "news_id": "yc_14_103193492",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:17",
+    "title": "消息人士称伊美未来将在伊斯兰堡举行新一轮谈判",
+    "url": "",
+    "summary": "消息人士称伊朗和美国将在5月底朝觐季结束后在伊斯兰堡举行新一轮谈判。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "谈判信号可能短期缓解紧张情绪，若进展顺利将降低供应中断风险。但谈判前景不确定。",
+    "risk_note": "谈判破裂可能重新加剧紧张局势。"
+  },
+  {
+    "news_id": "yc_15_103193480",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:11",
+    "title": "美尼米兹号航母打击群进入加勒比海",
+    "url": "",
+    "summary": "美军尼米兹号航母打击群进入加勒比海，包括航母及第17舰载机联队。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "美军多方向调动展示军事存在，地缘氛围升高，避险情绪可能增强。",
+    "risk_note": "航母部署未必直接导致冲突。"
+  },
+  {
+    "news_id": "yc_15_103193474",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:10",
+    "title": "美联储会议纪要：通胀偏高 中东局势加剧美经济前景不确定性",
+    "url": "",
+    "summary": "美联储4月会议纪要：维持利率3.5%-3.75%不变，通胀仍偏高，中东局势加剧经济前景不确定性。",
+    "region": "international",
+    "category": "macro",
+    "related_assets": [
+      "gold",
+      "silver",
+      "usd_index",
+      "bond_yield"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "高通胀使美联储难以快速转松，利率压制贵金属估值；但中东不确定性提振避险需求。",
+    "risk_note": "后续通胀数据若持续偏高，加息讨论可能升温。"
+  },
+  {
+    "news_id": "yc_15_103193470",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 07:07",
+    "title": "特朗普称愿多花几天等伊方消息 伊朗：不信任美国但将继续谈",
+    "url": "",
+    "summary": "特朗普称愿多花几天等伊朗消息，不急达成协议；伊朗称在强烈不信任美国的情况下继续谈判。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "双方互不信任且不急于达成协议，霍尔木兹紧张局势短期难以缓解。",
+    "risk_note": "若意外突破进展，地缘溢价可能快速消退。"
+  },
+  {
+    "news_id": "yc_15_103193457",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 06:42",
+    "title": "伊朗重申其对霍尔木兹海峡“管理监督范围”",
+    "url": "",
+    "summary": "伊朗波斯湾海峡管理局重申涉霍尔木兹海峡的管理监督范围，强调船只需与伊方协调并取得许可。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "伊朗制度化管控海峡将大幅增加航运不确定性，原油供应中断风险显著升高。",
+    "risk_note": "国际社会反应和潜在军事升级需密切关注。"
+  },
+  {
+    "news_id": "yc_15_103193452",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 05:43",
+    "title": "粮农组织警告：霍尔木兹海峡问题或引发严重的全球粮食价格危机",
+    "url": "",
+    "summary": "联合国粮农组织警告霍尔木兹海峡关闭可能引发系统性农业食品冲击，6-12个月内导致严重全球粮食价格危机。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "粮农组织最高级别预警，霍尔木兹问题已从能源扩展至粮食安全，系统性风险上升显著增强避险需求。",
+    "risk_note": "粮食危机若实际发生将抑制消费需求。"
+  },
+  {
+    "news_id": "yc_16_103193433",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:23",
+    "title": "特朗普被问及伊朗称不急",
+    "url": "",
+    "summary": "特朗普表示不急与伊朗达成协议，不会为中期选举而急于求成。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "美国不急达成协议意味着对峙可能延续，供应风险维持。",
+    "risk_note": "美国中期选举可能改变策略节奏。"
+  },
+  {
+    "news_id": "yc_16_103193431",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:21",
+    "title": "伊朗称将在“强烈不信任美国”的情况下继续推进谈判",
+    "url": "",
+    "summary": "伊朗外交部发言人强调将在强烈不信任美国的情况下继续推进谈判，坚决维护国家利益。目前通过巴基斯坦中间人进行间接沟通。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "伊朗对美不信任深化，通过第三方沟通效率有限，短期内关系难以突破。",
+    "risk_note": "间接谈判偶尔会有意外进展。"
+  },
+  {
+    "news_id": "yc_17_103193428",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:10",
+    "title": "沙特媒体：伊美将在朝觐季结束后举行新一轮谈判",
+    "url": "",
+    "summary": "沙特媒体报道伊美将在5月底朝觐季结束后于伊斯兰堡举行新一轮谈判。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "谈判时间表确定，市场可能开始计价缓和预期，油价短线承压。",
+    "risk_note": "朝觐季后实际谈判能否达成实质成果不确定。"
+  },
+  {
+    "news_id": "yc_17_103193426",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:10",
+    "title": "伦敦铜价反弹，受智利供应担忧及达成伊朗核协议希望推动",
+    "url": "",
+    "summary": "LME期铜收涨244美元报13656美元/吨，期铝、锌、铅、镍、锡均上涨，受智利供应担忧及伊朗谈判希望推动。",
+    "region": "international",
+    "category": "commodities",
+    "related_assets": [
+      "copper"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "基本金属全面反弹，智利供应干扰与中东谈判预期改善情绪，铜价获双重支撑。",
+    "risk_note": "基本金属受全球经济增长预期影响大。"
+  },
+  {
+    "news_id": "yc_17_103193424",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:09",
+    "title": "伊朗总统会见巴内政部长 讨论伊美间接谈判等议题",
+    "url": "",
+    "summary": "伊朗总统会见巴基斯坦内政部长，讨论伊美间接谈判进展及地区局势。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "巴基斯坦继续扮演中间人角色协调伊美谈判，进展有限，对市场影响较小。",
+    "risk_note": "谈判细节未披露，信息有限。"
+  },
+  {
+    "news_id": "yc_17_103193422",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:08",
+    "title": "“美联储传声筒”：降息讨论几近终结 美联储开始认真讨论加息可能性",
+    "url": "",
+    "summary": "美联储传声筒Nick Timiraos表示4月会议纪要显示多数与会者开始更认真考虑是否需要加息，降息讨论几乎不再进行。",
+    "region": "international",
+    "category": "usd_rates",
+    "related_assets": [
+      "gold",
+      "silver",
+      "usd_index",
+      "bond_yield"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "美联储可能转向加息的鹰派信号对贵金属是重大利空，实际利率上行预期压制黄金白银估值。",
+    "risk_note": "加息预期与市场实际定价可能不一致，若经济走弱加息讨论可能降温。"
+  },
+  {
+    "news_id": "yc_17_103193420",
+    "source": "第一财经",
+    "publish_time": "2026.05.21 03:07",
+    "title": "伊朗提出与阿曼合作建设霍尔木兹海峡长期安全机制",
+    "url": "",
+    "summary": "伊朗外交部表示正与阿曼合作制定霍尔木兹海峡长期安全机制，确保海峡稳定安全。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "伊朗提出安全机制框架可能为长期解决方案铺路，短期内海峡通行仍面临不确定性。",
+    "risk_note": "安全机制谈判耗时较长，短期效果有限。"
+  },
+  {
+    "news_id": "yc_17_103193402",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 23:27",
+    "title": "以军总参谋长称军队处于“最高级别戒备状态”",
+    "url": "",
+    "summary": "以色列国防军总参谋长扎米尔表示以军处于最高级别戒备状态，已为任何事态做好准备。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "以色列最高军事戒备显示中东局势一触即发，双方对峙加剧，避险需求高涨。",
+    "risk_note": "高戒备若未伴随实际行动，情绪可能逐步消退。"
+  },
+  {
+    "news_id": "yc_17_103193400",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 23:25",
+    "title": "美国10年期国债收益率当日下跌10个基点",
+    "url": "",
+    "summary": "美国10年期国债收益率当日下跌10个基点至4.56%。",
+    "region": "international",
+    "category": "usd_rates",
+    "related_assets": [
+      "bond_yield",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "high",
+    "reason": "美债收益率显著下行利好黄金，可能是避险资金流入债市的结果。",
+    "risk_note": "收益率下行可能是短期避险行为。"
+  },
+  {
+    "news_id": "yc_17_103193398",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 23:22",
+    "title": "WTI原油期货、布伦特原油期货均跌超5%",
+    "url": "",
+    "summary": "国际油价持续下挫，WTI原油期货、布伦特原油期货均跌超5%。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "油价单日暴跌5%以上，可能反映获利了结、谈判预期或技术性回调。多头情绪受挫。",
+    "risk_note": "油价高波动期，短期暴跌后反弹风险大。"
+  },
+  {
+    "news_id": "yc_18_103193391",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 23:01",
+    "title": "国内商品期货夜盘收盘",
+    "url": "",
+    "summary": "国内商品期货夜盘收盘：燃油跌3.07%，棉花涨0.22%，玻璃、纯碱、螺纹钢小幅下跌，焦炭涨0.11%。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "low",
+    "confidence": "medium",
+    "reason": "夜盘商品涨跌互现，能源品跌幅明显，黑色系整体平稳。",
+    "risk_note": "夜盘数据参考意义有限，需确认日盘走势。"
+  },
+  {
+    "news_id": "yc_18_103193384",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:48",
+    "title": "中华人民共和国和俄罗斯联邦关于倡导世界多极化和新型国际关系的联合声明",
+    "url": "",
+    "summary": "中俄发布倡导世界多极化和新型国际关系的联合声明。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "中俄联合声明强调多极化，对大宗商品市场直接影响有限。",
+    "risk_note": "大国关系长期影响能源格局，短期不具交易驱动价值。"
+  },
+  {
+    "news_id": "yc_18_103193378",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:41",
+    "title": "特朗普说在伊朗问题上内塔尼亚胡“听我的”",
+    "url": "",
+    "summary": "特朗普称内塔尼亚胡在伊朗问题上听他的，不急于结束与伊朗的冲突。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "美国对伊朗强硬且不急于结束冲突，意味着对峙可能延续。",
+    "risk_note": "政治周期可能改变策略。"
+  },
+  {
+    "news_id": "yc_19_103193371",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:33",
+    "title": "现货白银向上触及76美元",
+    "url": "",
+    "summary": "现货白银向上触及76美元/盎司，日内上涨3.7%。",
+    "region": "international",
+    "category": "silver",
+    "related_assets": [
+      "silver"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "白银价格显著突破76关口，日内涨幅3.7%显示市场情绪积极，避险与工业需求双重驱动。",
+    "risk_note": "白银波动性大，快速上涨后需警惕技术回调。"
+  },
+  {
+    "news_id": "yc_19_103193368",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:23",
+    "title": "以色列反对派要求尽快推动解散议会",
+    "url": "",
+    "summary": "以色列反对派施压执政联盟尽快推动解散议会法案，或提前举行议会选举。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "gold"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "以色列内部政治变动短期内对金价影响有限，但政治不确定性长期可能影响外交决策。",
+    "risk_note": "内部政治变化对市场影响有限。"
+  },
+  {
+    "news_id": "yc_19_103193364",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:21",
+    "title": "WTI原油期货、布伦特原油期货均跌超4%",
+    "url": "",
+    "summary": "国际油价短线走低，WTI原油期货、布伦特原油期货均跌超4%。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "油价连续下跌，从日内高点回落，反映供应担忧边际缓解或技术调整。",
+    "risk_note": "留意是否形成趋势性反转。"
+  },
+  {
+    "news_id": "yc_19_103193359",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:19",
+    "title": "原油系期货短线下挫",
+    "url": "",
+    "summary": "国内原油系期货短线下挫，低硫燃料油(LU)跌4%，SC原油跌超3%，燃料油、LPG跌超2%。",
+    "region": "domestic",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "国内原油系跟随国际油价走弱，能源化工板块短线承压。",
+    "risk_note": "国内期货夜盘流动性较低。"
+  },
+  {
+    "news_id": "yc_20_103193347",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 22:13",
+    "title": "以总理称已指示有关部门驱逐“全球坚韧船队”成员",
+    "url": "",
+    "summary": "以色列总理内塔尼亚胡称已指示有关部门驱逐全球坚韧船队成员，阻止其进入以色列领海并抵达加沙。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "以色列在加沙/航运问题上持续强硬，可能加剧地区紧张。",
+    "risk_note": "事件影响范围相对有限。"
+  },
+  {
+    "news_id": "yc_20_103193339",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 21:57",
+    "title": "晚间重大事件汇总",
+    "url": "",
+    "summary": "晚间重大事件汇总：李强签署矿产资源法实施条例；财政部公布1-4月财政收入数据；三星劳资达成共识；美以领导人通话长时间且戏剧性。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "矿产资源法中长期利好矿企；美以戏剧性通话暗示中东紧张。",
+    "risk_note": "汇总消息需拆解分析，综合判断。"
+  },
+  {
+    "news_id": "yc_20_103193319",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 21:46",
+    "title": "伊朗议长称敌人正寻求新一轮战争",
+    "url": "",
+    "summary": "伊朗议长卡利巴夫称敌人正寻求新一轮战争，伊朗武装力量已充分利用停火机会重建能力。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "伊朗最高立法机构领导人公开警示新的战争风险，地缘溢价获得支撑。",
+    "risk_note": "议长表态可能带有政治动员成分。"
+  },
+  {
+    "news_id": "yc_20_103193314",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 21:42",
+    "title": "伊朗议会议长：已关注到物价上涨问题 会努力解决",
+    "url": "",
+    "summary": "伊朗议会议长表示政府已注意到物价上涨和民众生活成本增加的问题，会努力解决。",
+    "region": "international",
+    "category": "macro",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "伊朗国内面临通胀压力，可能影响其经济政策，对全球大宗商品影响有限。",
+    "risk_note": "伊朗国内经济问题可能间接影响其出口决策。"
+  },
+  {
+    "news_id": "yc_22_103193237",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 21:04",
+    "title": "美称正继续执行对伊海上封锁 已迫使90艘船只改道",
+    "url": "",
+    "summary": "美国中央司令部称继续执行对伊海上封锁，已迫使90艘船只改道。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "美国海上封锁规模扩大，90艘船改道显示实质影响巨大，原油供应持续受阻。",
+    "risk_note": "封锁可能引发伊朗反制，局势升级风险显著。"
+  },
+  {
+    "news_id": "yc_22_103193232",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 21:01",
+    "title": "国内商品期货夜盘开盘",
+    "url": "",
+    "summary": "国内商品期货夜盘开盘：沪锡涨3.63%，沪银涨1.98%，沪锌涨0.82%，棉花涨0.4%，原油跌2.43%，燃油跌2.15%。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "silver",
+      "crude_oil"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "沪银夜盘涨近2%与现货白银联动；沪锡大涨；原油系全线下跌，贵金属与能源走势分化。",
+    "risk_note": "各品种走势分化明显，需分别关注各自驱动因素。"
+  },
+  {
+    "news_id": "yc_22_103193218",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 20:55",
+    "title": "伊朗最高领袖说伊朗人民正在进行“历史性抵抗”",
+    "url": "",
+    "summary": "伊朗最高领袖穆杰塔巴称伊朗人民正在进行前所未有的历史性抵抗。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "伊朗最高领袖强化抵抗叙事，暗示无意妥协，支撑地缘风险溢价。",
+    "risk_note": "最高领袖表态具有长期政策引导意义。"
+  },
+  {
+    "news_id": "yc_23_103193198",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 20:39",
+    "title": "WTI原油、布伦特原油均跌超3%",
+    "url": "",
+    "summary": "国际油价走低，WTI原油、布伦特原油均跌超3%。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "油价持续走弱，从高位累计回调显著。",
+    "risk_note": "关注回调是否反映基本面转变或仅是技术性调整。"
+  },
+  {
+    "news_id": "yc_23_103193195",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 20:36",
+    "title": "伊朗革命卫队称过去24小时内有26艘船通过霍尔木兹海峡",
+    "url": "",
+    "summary": "伊朗革命卫队称过去24小时内26艘船只在伊朗协调下通过霍尔木兹海峡，维持通航。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "伊朗强调海峡通航正常化，与美军封锁形成信息对比。实际通航状况仍需独立验证。",
+    "risk_note": "信息源为伊朗方面，存在立场偏差可能。"
+  },
+  {
+    "news_id": "yc_23_103193182",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 20:31",
+    "title": "美股盘前丨美股指期货齐涨 美股芯片股盘前走高",
+    "url": "",
+    "summary": "美股盘前：美参议院推进限制特朗普对伊动武法案；美以领导人通话戏剧性；美债收益率冲破5%；芯片股盘前走强。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold",
+      "bond_yield"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "参议院限制对伊动武意在约束总统，但美债收益率冲高信号利空贵金属，多空交织。",
+    "risk_note": "美债收益率突破5%关口需关注。"
+  },
+  {
+    "news_id": "yc_24_103193113",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 19:46",
+    "title": "伦锡涨逾5%",
+    "url": "",
+    "summary": "伦锡日内涨逾5%，报54308.75美元/吨。",
+    "region": "international",
+    "category": "commodities",
+    "related_assets": [
+      "copper"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "low",
+    "reason": "伦锡大幅上涨，可能与供应端扰动有关，但具体原因不明确。",
+    "risk_note": "锡市场相对较小，波动可能被放大。"
+  },
+  {
+    "news_id": "yc_26_103193065",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 19:16",
+    "title": "伊朗总统称战争期间能源生产供应未中断",
+    "url": "",
+    "summary": "伊朗总统表示在战时条件下，伊朗石油行业确保燃料生产和供应链未出现中断。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "medium",
+    "reason": "伊朗宣称能源生产正常，但市场关注出口通道而非生产端，对油价影响有限。",
+    "risk_note": "官方声明可能旨在稳定信心。"
+  },
+  {
+    "news_id": "yc_26_103193022",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 19:05",
+    "title": "粮农组织：霍尔木兹海峡通航问题或引发严重全球粮食价格危机",
+    "url": "",
+    "summary": "联合国粮农组织首席经济学家表示霍尔木兹海峡关闭是一场系统性农业食品冲击的开端，6-12个月内可能引发严重全球粮食价格危机。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "粮农组织高级别系统性预警，影响从能源延伸至粮食安全，避险需求获长期支撑。",
+    "risk_note": "危机传导需时间，短期以情绪反应为主。"
+  },
+  {
+    "news_id": "yc_27_103193003",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 18:53",
+    "title": "英国将推迟原定于九月份开始实施的燃油税上调计划",
+    "url": "",
+    "summary": "英国将推迟原定于9月开始实施的燃油税上调计划。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "medium",
+    "reason": "英国推迟燃油税上调反映政府应对高能源价格压力，对油价本身影响有限。",
+    "risk_note": "更多是财政政策决策。"
+  },
+  {
+    "news_id": "yc_27_103192979",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 18:43",
+    "title": "美以领导人通话“长时间且戏剧性”",
+    "url": "",
+    "summary": "以媒报道美国总统特朗普同以色列总理内塔尼亚胡当天凌晨通话，讨论地区局势，通话长时间且戏剧性。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "美以领导人高层对话内容戏剧性暗示局势关键节点，市场关注潜在决策方向。",
+    "risk_note": "通话内容未公开，实际结论不明。"
+  },
+  {
+    "news_id": "yc_32_103192860",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 17:22",
+    "title": "机构：中东战事或将英国家庭能源支出推高13%",
+    "url": "",
+    "summary": "英国能源咨询公司报告预测中东战事导致的能源价格上涨可能使英国家庭年度能源支出上限增长13%。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "中东战事推高欧洲能源成本已有量化预测，油价上涨通过通胀渠道影响贵金属。",
+    "risk_note": "能源成本上升若拖累经济增长，可能形成滞胀环境。"
+  },
+  {
+    "news_id": "yc_32_103192854",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 17:19",
+    "title": "上期所：对部分客户采取限制开仓监管措施",
+    "url": "",
+    "summary": "上期所公告称3组实际控制关系账户开仓交易量超限，交易所决定限制开仓。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "silver"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "medium",
+    "reason": "上期所加强监管可能抑制短线投机，对行情方向影响有限但提示监管关注度提升。",
+    "risk_note": "监管信号可能对短线资金形成威慑。"
+  },
+  {
+    "news_id": "yc_32_103192844",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 17:13",
+    "title": "国投白银LOF提示二级市场溢价风险",
+    "url": "",
+    "summary": "国投白银LOF二级市场交易价格明显高于基金份额净值，出现较大幅度溢价，基金公司发布风险提示。",
+    "region": "domestic",
+    "category": "silver",
+    "related_assets": [
+      "silver"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "high",
+    "reason": "白银LOF大幅溢价反映国内投资者看多情绪高涨，提示短期追高风险。",
+    "risk_note": "高溢价可能预示情绪过热，需警惕回调。"
+  },
+  {
+    "news_id": "yc_32_103192833",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 17:03",
+    "title": "欧元区4月CPI终值同比增长3%",
+    "url": "",
+    "summary": "欧元区4月CPI终值同比增长3%，与初值一致；环比增长1%。",
+    "region": "international",
+    "category": "macro",
+    "related_assets": [
+      "usd_index"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "欧元区通胀持平预期，欧美通胀差异影响美元指数走势，间接影响大宗商品。",
+    "risk_note": "通胀黏性制约ECB降息空间。"
+  },
+  {
+    "news_id": "yc_33_103192829",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 17:03",
+    "title": "李强签署国务院令 公布《中华人民共和国矿产资源法实施条例》",
+    "url": "",
+    "summary": "李强签署国务院令公布《中华人民共和国矿产资源法实施条例》，自2026年6月15日施行。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "copper"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "矿产资源法实施条例长期利好国内矿业规范发展，与短期贵金属原油关联有限。",
+    "risk_note": "中长期政策需结合具体细则评估。"
+  },
+  {
+    "news_id": "yc_33_103192811",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 16:54",
+    "title": "WTI原油、布伦特原油均跌超2%",
+    "url": "",
+    "summary": "国际油价走低，WTI原油、布伦特原油均跌超2%。",
+    "region": "international",
+    "category": "crude_oil",
+    "related_assets": [
+      "crude_oil"
+    ],
+    "impact_direction": "bearish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "油价延续下跌趋势，累计跌幅显著，短期空头动能占优。",
+    "risk_note": "连续下跌后可能出现技术性反弹。"
+  },
+  {
+    "news_id": "yc_34_103192784",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 16:31",
+    "title": "在岸人民币兑美元16:30收盘，较上一交易日跌21点",
+    "url": "",
+    "summary": "在岸人民币兑美元收盘报6.8060，较上一交易日跌21点。",
+    "region": "domestic",
+    "category": "macro",
+    "related_assets": [
+      "usd_index"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "人民币小幅贬值对贵金属国内价格影响有限。",
+    "risk_note": "大幅贬值才可能通过进口成本影响国内商品。"
+  },
+  {
+    "news_id": "yc_35_103192768",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 16:15",
+    "title": "伊朗警告若再遭袭战火将溢出中东",
+    "url": "",
+    "summary": "伊朗伊斯兰革命卫队声明警告若再遭袭，战火将溢出中东地区，反击将在美以意想不到的地方出现。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "high",
+    "confidence": "high",
+    "reason": "伊朗明确警告冲突可能升级并扩散，地缘风险溢价维持高位。",
+    "risk_note": "若局势意外缓和，地缘溢价可能快速消退。"
+  },
+  {
+    "news_id": "yc_36_103192744",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 16:09",
+    "title": "以军称未来数月人员短缺问题或将加剧",
+    "url": "",
+    "summary": "以军人事局表示随着服役期缩短，人员短缺预计在未来几个月显著加剧。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "以色列军队人力短缺是长期结构性问题，对短期局势影响有限。",
+    "risk_note": "长期因素，非短期驱动。"
+  },
+  {
+    "news_id": "yc_36_103192720",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 15:57",
+    "title": "美军加油机现身以色列机场",
+    "url": "",
+    "summary": "美军加油机被目击停放在以色列特拉维夫附近的本-古里安国际机场。",
+    "region": "international",
+    "category": "geopolitics",
+    "related_assets": [
+      "crude_oil",
+      "gold"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "medium",
+    "confidence": "high",
+    "reason": "美军在以色列部署加油机暗示可能的空中行动准备，地缘紧张升级。",
+    "risk_note": "军事部署可能是防御性姿态。"
+  },
+  {
+    "news_id": "yc_37_103192683",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 15:39",
+    "title": "外交部回应中美经贸合作：中美将尽快锁定经贸成果",
+    "url": "",
+    "summary": "外交部回应中美经贸合作：中美将尽快锁定经贸成果。",
+    "region": "domestic",
+    "category": "macro",
+    "related_assets": [
+      "usd_index"
+    ],
+    "impact_direction": "neutral",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "中美经贸关系改善信号对美元和全球贸易有利，对贵金属影响中性偏正面。",
+    "risk_note": "经贸成果细节不明，影响有限。"
+  },
+  {
+    "news_id": "yc_38_103192645",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 15:19",
+    "title": "国债期货收盘全线上涨",
+    "url": "",
+    "summary": "国债期货收盘全线上涨，30年期主力合约涨0.01%。",
+    "region": "domestic",
+    "category": "macro",
+    "related_assets": [
+      "bond_yield"
+    ],
+    "impact_direction": "bullish",
+    "impact_strength": "low",
+    "confidence": "low",
+    "reason": "国债期货小幅上涨反映国内流动性宽松预期，对贵金属影响有限。",
+    "risk_note": "国内债市与贵金属联动较弱。"
+  },
+  {
+    "news_id": "yc_38_103192609",
+    "source": "第一财经",
+    "publish_time": "2026.05.20 15:02",
+    "title": "国内商品期市收盘涨跌参半",
+    "url": "",
+    "summary": "国内商品期市收盘涨跌参半，集运指数(欧线)涨8.19%，沪锡涨2.05%，不锈钢涨1.57%。",
+    "region": "domestic",
+    "category": "commodities",
+    "related_assets": [
+      "copper",
+      "crude_oil"
+    ],
+    "impact_direction": "mixed",
+    "impact_strength": "medium",
+    "confidence": "medium",
+    "reason": "航运期货大涨8%反映中东地缘对海运价格直接冲击，基本金属小幅收涨。",
+    "risk_note": "航运价格波动可能向大宗商品传导。"
+  }
+]
